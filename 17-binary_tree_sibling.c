@@ -12,7 +12,7 @@ binary_tree_t *binary_tree_sibling(binary_tree_t *node)
 	binary_tree_t *sibling, *temp;
 
 	if (node == NULL || node->parent == NULL)
-		return (0);
+		return (NULL);
 
 	temp = node;
 	node = node->parent;
