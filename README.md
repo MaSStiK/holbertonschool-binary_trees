@@ -1,1 +1,44 @@
 # holbertonschool-binary_trees
+
+## Files
+
+- 0-binary_tree_node.c - Create a binary tree node.
+- 0-main.c - Test the binary_tree_node function.
+- 1-binary_tree_insert_left.c - Insert a node as the left child of another node.
+- 1-main.c - Test the binary_tree_insert_left function.
+- 2-binary_tree_insert_right.c - Insert a node as the right child of another node.
+- 2-main.c - Test the binary_tree_insert_right function.
+- 3-binary_tree_delete.c - Delete an entire binary tree and free all allocated memory.
+- 3-main.c - Test the binary_tree_delete function.
+- 4-binary_tree_is_leaf.c - Check if a node is a leaf.
+- 4-main.c - Test the binary_tree_is_leaf function.
+- 5-binary_tree_is_root.c - Check if a node is a root.
+- 5-main.c - Test the binary_tree_is_root function.
+- 6-binary_tree_preorder.c - Traverse a binary tree using pre-order traversal.
+- 6-main.c - Test the binary_tree_preorder function.
+- 7-binary_tree_inorder.c - Traverse a binary tree using in-order traversal.
+- 7-main.c - Test the binary_tree_inorder function.
+- 8-binary_tree_postorder.c - Traverse a binary tree using post-order traversal.
+- 8-main.c - Test the binary_tree_postorder function.
+- 9-binary_tree_height.c - Measure the height of a binary tree.
+- 9-main.c - Test the binary_tree_height function.
+- 10-binary_tree_depth.c - Measure the depth of a node in a binary tree.
+- 10-main.c - Test the binary_tree_depth function.
+- 11-binary_tree_size.c - Measure the size of a binary tree.
+- 11-main.c - Test the binary_tree_size function.
+- 12-binary_tree_leaves.c - Count the leaves in a binary tree.
+- 12-main.c - Test the binary_tree_leaves function.
+- 13-binary_tree_nodes.c - Count the nodes with at least one child in a binary tree.
+- 13-main.c - Test the binary_tree_nodes function.
+- 14-binary_tree_balance.c - Measure the balance factor of a binary tree.
+- 14-main.c - Test the binary_tree_balance function.
+- 15-binary_tree_is_full.c - Check if a binary tree is full.
+- 15-main.c - Test the binary_tree_is_full function.
+- 16-binary_tree_is_perfect.c - Check if a binary tree is perfect.
+- 16-main.c - Test the binary_tree_is_perfect function.
+- 17-binary_tree_sibling.c - Find the sibling of a node.
+- 17-main.c - Test the binary_tree_sibling function.
+- 18-binary_tree_uncle.c - Find the uncle of a node.
+- 18-main.c - Test the binary_tree_uncle function.
+- binary_tree_print.c - Print a visual representation of a binary tree.
+- binary_trees.h - Define the binary tree structure, type aliases and function prototypes used throughout the project.
